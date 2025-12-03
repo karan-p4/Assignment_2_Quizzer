@@ -1,0 +1,41 @@
+[
+  {
+    "question": "Which of the following best describes the fundamental structure of a cubic spline?",
+    "type": "mcq",
+    "options": [
+      "A single polynomial of degree three.",
+      "A piecewise function composed of linear segments.",
+      "A piecewise function made of cubic polynomials.",
+      "A continuous function with constant first and second derivatives everywhere.",
+      "A method for approximating definite integrals."
+    ],
+    "correct_answer": "A piecewise function made of cubic polynomials.",
+    "explanation": "According to the study notes, 'A cubic spline is a piecewise function made of cubic polynomials.'"
+  },
+  {
+    "question": "A key property of cubic splines that ensures a 'smooth overall curve' at interior knots is that:",
+    "type": "mcq",
+    "options": [
+      "Only the function values match at the knots.",
+      "The first and second derivatives match at interior knots.",
+      "The third derivative is continuous across all segments.",
+      "All segments are identical cubic polynomials.",
+      "The spline passes through all data points but is not necessarily smooth."
+    ],
+    "correct_answer": "The first and second derivatives match at interior knots.",
+    "explanation": "The context states that for cubic splines, 'First and second derivatives match at interior knots,' which contributes to the overall smoothness."
+  },
+  {
+    "question": "Cubic splines are particularly useful for interpolation in which scenario?",
+    "type": "mcq",
+    "options": [
+      "When the data is perfectly evenly spaced and linear.",
+      "When the function being interpolated is a simple parabola.",
+      "When the data is uneven.",
+      "When high-order polynomial regression is preferred over interpolation.",
+      "When approximating roots of equations is the primary goal."
+    ],
+    "correct_answer": "When the data is uneven.",
+    "explanation": "The notes highlight that cubic splines are 'Useful for interpolation when data is uneven.'"
+  }
+]

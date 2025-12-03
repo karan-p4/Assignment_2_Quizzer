@@ -1,0 +1,115 @@
+[
+  {
+    "id": "mcq_generation_cubic_splines",
+    "mode": "generate",
+    "topic": "cubic splines",
+    "min_questions": 2,
+    "expected_terms": ["spline", "smooth"]
+  },
+  {
+    "id": "mcq_generation_simpson",
+    "mode": "generate",
+    "topic": "simpson's rule",
+    "min_questions": 2,
+    "expected_terms": ["parabola", "integral"]
+  },
+  {
+    "id": "mcq_generation_linear_algebra",
+    "mode": "generate",
+    "topic": "eigenvalues",
+    "min_questions": 2,
+    "expected_terms": ["matrix", "vector"]
+  },
+  {
+    "id": "short_generation_pca",
+    "mode": "generate",
+    "topic": "principal component analysis",
+    "min_questions": 1,
+    "expected_terms": ["variance", "dimension"]
+  },
+  {
+    "id": "grade_high_quality",
+    "mode": "grade",
+    "question": "What is Simpson's rule?",
+    "student_answer": "It approximates integrals using parabolas.",
+    "reference": "Simpson's rule approximates integrals using parabolic arcs.",
+    "min_score": 0.75
+  },
+  {
+    "id": "grade_low_quality",
+    "mode": "grade",
+    "question": "What is an eigenvector?",
+    "student_answer": "It's a math thing.",
+    "reference": "An eigenvector remains scaled under transformation.",
+    "max_score": 0.5
+  },
+  {
+    "id": "grade_pca",
+    "mode": "grade",
+    "question": "Describe PCA",
+    "student_answer": "It reduces dimensions and highlights variance",
+    "reference": "PCA transforms data to maximize variance directions",
+    "min_score": 0.75
+  },
+  {
+    "id": "rag_query_match",
+    "mode": "retrieve",
+    "query": "spline",
+    "expected_nonempty": true
+  },
+  {
+    "id": "rag_query_bad",
+    "mode": "retrieve",
+    "query": "asdhkasdkhajskdhashd",
+    "expected_nonempty": false
+  },
+  {
+    "id": "mcq_uses_context",
+    "mode": "generate",
+    "topic": "matrix determinant",
+    "min_questions": 2,
+    "expected_terms": ["area", "invertible"]
+  },
+  {
+    "id": "grade_contextual_term",
+    "mode": "grade",
+    "question": "What is PCA?",
+    "student_answer": "It compresses data",
+    "reference": "PCA reduces dimensionality by variance",
+    "min_score": 0.5
+  },
+  {
+    "id": "generate_short_about_regression",
+    "mode": "generate",
+    "topic": "regression",
+    "min_questions": 1,
+    "expected_terms": ["prediction", "data"]
+  },
+  {
+    "id": "generate_mcq_clustering",
+    "mode": "generate",
+    "topic": "clustering",
+    "min_questions": 1,
+    "expected_terms": ["grouping", "similarity"]
+  },
+  {
+    "id": "grade_low_explanation",
+    "mode": "grade",
+    "question": "What is machine learning?",
+    "student_answer": "It makes computers learn",
+    "reference": "ML identifies patterns to make predictions",
+    "max_score": 0.5
+  },
+  {
+    "id": "rag_query_ml",
+    "mode": "retrieve",
+    "query": "machine learning",
+    "expected_nonempty": true
+  },
+  {
+    "id": "rag_query_determinant",
+    "mode": "retrieve",
+    "query": "determinant",
+    "expected_nonempty": true
+  }
+]
